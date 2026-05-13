@@ -1,3 +1,7 @@
+Plik CSV generowany jest w osobnym skrypcie, ponieważ aplikacja Flask nie powinna tworzyć plików przy każdym odświeżeniu strony
+
+
+
 Odpowiedzi na pytania z zadania
 1.Czy można „zapiklować” więcej niż jeden obiekt bez opakowywania ich w kontener?
 Tak.  
